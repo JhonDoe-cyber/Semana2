@@ -1,0 +1,14 @@
+C:\MisProyectos\TiendaJugos\bin\Debug\net8.0\TiendaJugos.exe
+C:\MisProyectos\TiendaJugos\bin\Debug\net8.0\TiendaJugos.deps.json
+C:\MisProyectos\TiendaJugos\bin\Debug\net8.0\TiendaJugos.runtimeconfig.json
+C:\MisProyectos\TiendaJugos\bin\Debug\net8.0\TiendaJugos.dll
+C:\MisProyectos\TiendaJugos\bin\Debug\net8.0\TiendaJugos.pdb
+C:\MisProyectos\TiendaJugos\obj\Debug\net8.0\TiendaJugos.GeneratedMSBuildEditorConfig.editorconfig
+C:\MisProyectos\TiendaJugos\obj\Debug\net8.0\TiendaJugos.AssemblyInfoInputs.cache
+C:\MisProyectos\TiendaJugos\obj\Debug\net8.0\TiendaJugos.AssemblyInfo.cs
+C:\MisProyectos\TiendaJugos\obj\Debug\net8.0\TiendaJugos.csproj.CoreCompileInputs.cache
+C:\MisProyectos\TiendaJugos\obj\Debug\net8.0\TiendaJugos.dll
+C:\MisProyectos\TiendaJugos\obj\Debug\net8.0\refint\TiendaJugos.dll
+C:\MisProyectos\TiendaJugos\obj\Debug\net8.0\TiendaJugos.pdb
+C:\MisProyectos\TiendaJugos\obj\Debug\net8.0\TiendaJugos.genruntimeconfig.cache
+C:\MisProyectos\TiendaJugos\obj\Debug\net8.0\ref\TiendaJugos.dll
